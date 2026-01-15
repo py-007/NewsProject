@@ -1,4 +1,4 @@
-# 🎬 Movie Project
+# 🎬 News Project
 
 A simple Django web application that displays news based on categories like
 Business, Sports, and Entertainment.
